@@ -53,11 +53,15 @@ GPIOF_GPIOPCTL	.equ	0x4002552c
 
 PASSWORD	.equ	0x20001010
 
+
+FELKOD	.equ	0x20001016
+
 main:				; Start av programmet
 	
 	bl inituart ;; init
 	bl initGPIOE
 	bl initGPIOF
+	bl initvalues
 	bl activatealarm
 
 
@@ -77,10 +81,21 @@ activate:
 	bl activatealarm
 	b endloop
 
+failed:
+	mov r4,  #(FELKOD & 0xffff)
+	movt r4, #(FELKOD >> 16)
+	mov r5, #14
+
+	push {lr}
+	bl printstring
+	pop {lr}
+
+	b endloop
+
 test:
 	bl checkcode
 	cmp r4, #0x0
-	beq activate
+	beq failed
 
 	bl deactivatealarm
 	b endloop
@@ -130,6 +145,36 @@ push0:
 	orr r5, r5, #0x30 ; 0 in ascii
 
 	b aftercompareascii
+
+
+initvalues:
+	mov r0,  #(FELKOD & 0xffff) ; set string to "Felaktig kod!"
+	movt r0, #(FELKOD >> 16)
+
+	mov r1,  #(0x616c6546 & 0xFFFF)
+	movt r1, #(0x616c6546 >> 16)
+
+	str r1, [r0]
+	add r0, r0, #4
+
+	mov r1,  #(0x6769746b & 0xFFFF)
+	movt r1, #(0x6769746b >> 16)
+
+	str r1, [r0]
+	add r0, r0, #4
+
+	mov r1,  #(0x646f6b20 & 0xFFFF)
+	movt r1, #(0x646f6b20 >> 16)
+
+	str r1, [r0]
+	add r0, r0, #4
+
+	mov r1,  #(0x00002021 & 0xFFFF)
+	movt r1, #(0x00002021 >> 16)
+
+	str r1, [r0]
+
+	bx lr
 
 
 
@@ -188,16 +233,16 @@ getkey:
 	movt r3, #(GPIOE_GPIODATA >> 16)
 afterinitgetkey:
 	ldr r4, [r3]
-	lsr r2, r4, #0x4
-	cmp r2, #0x0
+	and r2, r4, #0x10 ;10000 get bit 4
+	cmp r2, #0x10
 	beq afterinitgetkey
 
 waitforrelease:
 
 	ldr r4, [r3]
-	lsr r2, r4, #0x4
-	cmp r2, #0x1
-	beq waitforrelease
+	and r2, r4, #0x10 ;10000 get bit 4
+	cmp r2, #0x10
+	bne waitforrelease
 
 	and r4, r4, #0xF
 	pop {lr}

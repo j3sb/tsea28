@@ -1,17 +1,17 @@
 ******************************************************************************
                   TI ARM Linker Unix v18.12.4                  
 ******************************************************************************
->> Linked Tue Feb 16 14:34:16 2021
+>> Linked Mon Feb 22 13:49:07 2021
 
 OUTPUT FILE NAME:   <tsea28-lab1a.out>
-ENTRY POINT SYMBOL: "_c_int00_noinit_noargs"  address: 00000539
+ENTRY POINT SYMBOL: "_c_int00_noinit_noargs"  address: 00000595
 
 
 MEMORY CONFIGURATION
 
          name            origin    length      used     unused   attr    fill
 ----------------------  --------  ---------  --------  --------  ----  --------
-  FLASH                 00000000   00040000  00000578  0003fa88  R  X
+  FLASH                 00000000   00040000  000005d4  0003fa2c  R  X
   SRAM                  20000000   00008000  00000200  00007e00  RW X
 
 
@@ -19,9 +19,9 @@ SEGMENT ALLOCATION MAP
 
 run origin  load origin   length   init length attrs members
 ----------  ----------- ---------- ----------- ----- -------
-00000000    00000000    00000578   00000578    r-x
+00000000    00000000    000005d4   000005d4    r-x
   00000000    00000000    0000026c   0000026c    r-- .intvecs
-  0000026c    0000026c    0000030c   0000030c    r-x .text
+  0000026c    0000026c    00000368   00000368    r-x .text
 20000000    20000000    00000200   00000000    rw-
   20000000    20000000    00000200   00000000    rw- .stack
 
@@ -34,13 +34,13 @@ section   page    origin      length       input sections
 .intvecs   0    00000000    0000026c     
                   00000000    0000026c     tm4c123gh6pm_startup_ccs.obj (.intvecs)
 
-.text      0    0000026c    0000030c     
-                  0000026c    000002ca     lab1a.obj (.text)
-                  00000536    00000002     --HOLE-- [fill = 0]
-                  00000538    0000002c     rtsv7M4_T_le_v4SPD16_eabi.lib : boot_cortex_m.c.obj (.text:_c_int00_noinit_noargs:_c_int00_noinit_noargs)
-                  00000564    0000000c     tm4c123gh6pm_startup_ccs.obj (.text)
-                  00000570    00000004     rtsv7M4_T_le_v4SPD16_eabi.lib : pre_init.c.obj (.text:_system_pre_init)
-                  00000574    00000004                                   : exit.c.obj (.text:abort:abort)
+.text      0    0000026c    00000368     
+                  0000026c    00000326     lab1a.obj (.text)
+                  00000592    00000002     --HOLE-- [fill = 0]
+                  00000594    0000002c     rtsv7M4_T_le_v4SPD16_eabi.lib : boot_cortex_m.c.obj (.text:_c_int00_noinit_noargs:_c_int00_noinit_noargs)
+                  000005c0    0000000c     tm4c123gh6pm_startup_ccs.obj (.text)
+                  000005cc    00000004     rtsv7M4_T_le_v4SPD16_eabi.lib : pre_init.c.obj (.text:_system_pre_init)
+                  000005d0    00000004                                   : exit.c.obj (.text:abort:abort)
 
 .cinit     0    00000000    00000000     UNINITIALIZED
 
@@ -56,10 +56,10 @@ MODULE SUMMARY
        Module                         code   ro data   rw data
        ------                         ----   -------   -------
     ./
-       lab1a.obj                      714    0         0      
+       lab1a.obj                      806    0         0      
        tm4c123gh6pm_startup_ccs.obj   12     620       0      
     +--+------------------------------+------+---------+---------+
-       Total:                         726    620       0      
+       Total:                         818    620       0      
                                                               
     /opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib/rtsv7M4_T_le_v4SPD16_eabi.lib
        boot_cortex_m.c.obj            44     0         0      
@@ -70,15 +70,15 @@ MODULE SUMMARY
                                                               
        Stack:                         0      0         512    
     +--+------------------------------+------+---------+---------+
-       Grand Total:                   778    620       512    
+       Grand Total:                   870    620       512    
 
 
 GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
 
 address   name                  
 -------   ----                  
-00000575  C$$EXIT               
-00000565  ResetISR              
+000005d1  C$$EXIT               
+000005c1  ResetISR              
 20000200  __STACK_END           
 00000200  __STACK_SIZE          
 20000200  __STACK_TOP           
@@ -90,9 +90,9 @@ ffffffff  __binit__
 ffffffff  __c_args__            
 UNDEFED   __mpu_init            
 20000000  __stack               
-00000539  _c_int00_noinit_noargs
-00000571  _system_pre_init      
-00000575  abort                 
+00000595  _c_int00_noinit_noargs
+000005cd  _system_pre_init      
+000005d1  abort                 
 ffffffff  binit                 
 00000000  g_pfnVectors          
 0000026d  main                  
@@ -106,11 +106,11 @@ address   name
 00000000  g_pfnVectors          
 00000200  __STACK_SIZE          
 0000026d  main                  
-00000539  _c_int00_noinit_noargs
-00000565  ResetISR              
-00000571  _system_pre_init      
-00000575  C$$EXIT               
-00000575  abort                 
+00000595  _c_int00_noinit_noargs
+000005c1  ResetISR              
+000005cd  _system_pre_init      
+000005d1  C$$EXIT               
+000005d1  abort                 
 20000000  __stack               
 20000200  __STACK_END           
 20000200  __STACK_TOP           

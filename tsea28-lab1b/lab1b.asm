@@ -142,8 +142,6 @@ failed:
 
 	str r4, [r0]
 
-	bl activatealarm
-
 	b endloop
 
 testlong:
@@ -308,16 +306,16 @@ getkey:
 	movt r3, #(GPIOE_GPIODATA >> 16)
 afterinitgetkey:
 	ldr r4, [r3]
-	lsr r2, r4, #0x4
-	cmp r2, #0x0
+	and r2, r4,  #0x10 ;10000 get bit 4
+	cmp r2, #0x10
 	beq afterinitgetkey
 
 waitforrelease:
 
 	ldr r4, [r3]
-	lsr r2, r4, #0x4
-	cmp r2, #0x1
-	beq waitforrelease
+	and r2, r4,  #0x10 ;10000 get bit 4
+	cmp r2, #0x10
+	bne waitforrelease
 
 	and r4, r4, #0xF
 	pop {lr}
