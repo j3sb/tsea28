@@ -54,14 +54,14 @@ GPIOF_GPIOPCTL	.equ	0x4002552c
 PASSWORD	.equ	0x20001010
 
 
-FELKOD	.equ	0x20001016
+
+FEL    .string    "Felaktig kod!",13,10,0
 
 main:				; Start av programmet
 	
 	bl inituart ;; init
 	bl initGPIOE
 	bl initGPIOF
-	bl initvalues
 	bl activatealarm
 
 
@@ -78,13 +78,18 @@ endloop:
 	b endloop
 
 activate:
+	mov r0, #(CODE & 0xFFFF)
+	movt r0, #(CODE >> 16)
+	mov r1, #0
+
+	str r1, [r0]
+
 	bl activatealarm
 	b endloop
 
 failed:
-	mov r4,  #(FELKOD & 0xffff)
-	movt r4, #(FELKOD >> 16)
-	mov r5, #14
+	adr  r4, FEL
+	mov r5, #16
 
 	push {lr}
 	bl printstring
@@ -145,36 +150,6 @@ push0:
 	orr r5, r5, #0x30 ; 0 in ascii
 
 	b aftercompareascii
-
-
-initvalues:
-	mov r0,  #(FELKOD & 0xffff) ; set string to "Felaktig kod!"
-	movt r0, #(FELKOD >> 16)
-
-	mov r1,  #(0x616c6546 & 0xFFFF)
-	movt r1, #(0x616c6546 >> 16)
-
-	str r1, [r0]
-	add r0, r0, #4
-
-	mov r1,  #(0x6769746b & 0xFFFF)
-	movt r1, #(0x6769746b >> 16)
-
-	str r1, [r0]
-	add r0, r0, #4
-
-	mov r1,  #(0x646f6b20 & 0xFFFF)
-	movt r1, #(0x646f6b20 >> 16)
-
-	str r1, [r0]
-	add r0, r0, #4
-
-	mov r1,  #(0x00002021 & 0xFFFF)
-	movt r1, #(0x00002021 >> 16)
-
-	str r1, [r0]
-
-	bx lr
 
 
 

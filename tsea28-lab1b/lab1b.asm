@@ -51,12 +51,13 @@ GPIOF_GPIOCR	.equ	0x40025524
 GPIOF_GPIOAMSEL	.equ	0x40025528
 GPIOF_GPIOPCTL	.equ	0x4002552c
 
-STRING		.equ	0x010000c0
+
 PASSWORD	.equ	0x20001010
 FAILCOUNT	.equ	0x2000102C
 
-ASCIIFAILCOUNT1	.equ	0x20001042
-ASCIIFAILCOUNT2	.equ	0x20001046
+
+activated		.equ	0x2000104A
+
 
 main:				; Start av programmet
 	
@@ -83,6 +84,7 @@ endloop:
 	b endloop
 
 activate:
+
 	bl activatealarm
 	b endloop
 
@@ -94,46 +96,35 @@ test:
 	bl deactivatealarm
 	b endloop
 
+FAILSTRING	.equ	0x2000106E
+
 failed:
-	mov r4,  #(FELKOD & 0xffff)
-	movt r4, #(FELKOD >> 16)
+
+	adr r4, FEL ; prints fel...
 	mov r5, #14
 
 	push {lr}
 	bl printstring
 	pop {lr}
 
-	mov r0,  #(FAILCOUNT & 0xffff)
+	mov r0,  #(FAILCOUNT & 0xffff); convert int to ascii, goes from 0 to 99
 	movt r0, #(FAILCOUNT >> 16)
 
 	ldr r4, [r0]
 
-	bl converttoascii
+	mov r5,  #(FAILSTRING & 0xffff)
+	movt r5, #(FAILSTRING >> 16)
 
-	mov r4,  #(ASCIIFAILCOUNT1 & 0xffff)
-	movt r4, #(ASCIIFAILCOUNT1 >> 16)
+	bl printint
 
-	str r5, [r4]
-
-	mov r5, #4
-
-	push {lr}
-	bl printstring
-	pop {lr}
-
-
-	mov r4,  #(ASCIIFAILCOUNT2 & 0xffff)
-	movt r4, #(ASCIIFAILCOUNT2 >> 16)
-
-	str r6, [r4]
-
-	mov r5, #4
+	adr r4, LINEBREAK ; end of line
+	mov r5, #2
 
 	push {lr}
 	bl printstring
 	pop {lr}
 
-	mov r0,  #(FAILCOUNT & 0xffff)
+	mov r0,  #(FAILCOUNT & 0xffff) ; increment count
 	movt r0, #(FAILCOUNT >> 16)
 
 	ldr r4, [r0]
@@ -145,27 +136,26 @@ failed:
 	b endloop
 
 testlong:
-	bl checkcode
-	cmp r4, #0x0
-	beq activate
+	mov r0, #(activated & 0xFFFF)
+	movt r0, #(activated >> 16)
+	ldr r1,  [r0]
+	cmp r1, #1
+	bne endloop
 
 	bl checkcodelong
-	cmp r4, #0x0
-	beq activate
+	cmp r4, #0x1
+	bne endloop
+
+
+	mov r0, #(CODE & 0xFFFF)
+	movt r0, #(CODE >> 16)
+	ldr r1, [r0]
+
+	mov r0, #(PASSWORD & 0xFFFF)
+	movt r0, #(PASSWORD >> 16)
+	str r1, [r0]
 
 	bl activatealarm
-
-	bl getkey
-	bl changepassword
-
-	bl getkey
-	bl changepassword
-
-	bl getkey
-	bl changepassword
-
-	bl getkey
-	bl changepassword
 
 	b endloop
 
@@ -178,75 +168,31 @@ initvalues:
 	mov r1, #0
 	str r1, [r0]
 
-	mov r0,  #(FELKOD & 0xffff) ; set string to "Felaktig kod!"
-	movt r0, #(FELKOD >> 16)
-
-	mov r1,  #(0x616c6546 & 0xFFFF)
-	movt r1, #(0x616c6546 >> 16)
-
-	str r1, [r0]
-	add r0, r0, #4
-
-	mov r1,  #(0x6769746b & 0xFFFF)
-	movt r1, #(0x6769746b >> 16)
-
-	str r1, [r0]
-	add r0, r0, #4
-
-	mov r1,  #(0x646f6b20 & 0xFFFF)
-	movt r1, #(0x646f6b20 >> 16)
-
-	str r1, [r0]
-	add r0, r0, #4
-
-	mov r1,  #(0x00002021 & 0xFFFF)
-	movt r1, #(0x00002021 >> 16)
-
-	str r1, [r0]
-
 	bx lr
 
 
-;; converts r4 to a string in r5 and r6 in ascii
-;; förstör r0, r1, r3, r4, r5, r6
-converttoascii:
-	mov r0, #2
-afterconvertinit1:
-	mov r1, #4
-afterconvertinit2:
-	mov r3, r4
-	lsl r3, #0x1F
-	cmp r3, #0x0
-	beq push0
+;; prints the int in r4 funkar mellan 0 och 99
+;; förstör r0, r1, r2, r3, r4, r5
+printint:
+	push {lr}
 
-	lsl r5, #8
-	orr r5, r5, #0x31 ; 1 in ascii
+	mov r5, #10
+	mov r0, #0x30 ; 1st number
+	udiv r1, r4, r5
+	orr r0, r1
 
-aftercompareascii:
-	lsr r4, #1
+	mul r3, r1, r5
+	sub r3, r4, r3
 
-	sub r1, #1
-	cmp r1, #0x0
-	bne afterconvertinit2
+	bl printchar
 
-	push {r5}
+	mov r0, #0x30 ; 2nd number
+	orr r0, r3
 
-	sub r0, #1
-	cmp r0, #0x0
-	bne afterconvertinit1
+	bl printchar
 
-	pop {r5}
-	pop {r6}
-
+	pop {lr}
 	bx lr
-
-
-
-push0:
-	lsl r5, #8
-	orr r5, r5, #0x30 ; 0 in ascii
-
-	b aftercompareascii
 
 
 
@@ -272,6 +218,12 @@ afterpush:
 ;; Sätter led grön
 ;; förstör r0, r1
 deactivatealarm:
+
+	mov r0, #(activated & 0xFFFF)
+	movt r0, #(activated >> 16)
+	mov r1, #1
+	str r1, [r0]
+
 	mov r0,  #(GPIOF_GPIODATA & 0xffff)
 	movt r0, #(GPIOF_GPIODATA >> 16)
 
@@ -282,10 +234,26 @@ deactivatealarm:
 	bx lr
 
 
-FELKOD	.equ	0x20001016
+			.align 4
+FEL    		.string    "Felaktig kod! ",0
+			.align 4
+LINEBREAK	.string		13,10,0
+
 ;; Sätter led röd
 ;; förstör r0, r1, r2, r4, r5
 activatealarm:
+	mov r0, #(CODE & 0xFFFF) ;;reset input
+	movt r0, #(CODE >> 16)
+	mov r1, #0
+
+	str r1, [r0]
+
+
+	mov r0, #(activated & 0xFFFF)
+	movt r0, #(activated >> 16)
+	mov r1, #0
+	str r1, [r0]
+
 	mov r0,  #(GPIOF_GPIODATA & 0xffff)
 	movt r0, #(GPIOF_GPIODATA >> 16)
 
@@ -409,15 +377,15 @@ setr4to1:
 	bx lr
 
 
-;; Kollar om coden i CODELONG är samma än i PASSWORD
+;; Kollar om coden i CODELONG är samma än i CODE
 ;; returnerar 1 i r4 om coden är rätt annars 0
 ;; förstör r2, r3
 checkcodelong:
-	mov r3,  #(CODELONG & 0xFFFF)
-	movt r3, #(CODELONG >> 16)
+	mov r3,  #(CODE & 0xFFFF)
+	movt r3, #(CODE >> 16)
 
-	mov r2,  #(PASSWORD & 0xFFFF)
-	movt r2, #(PASSWORD >> 16)
+	mov r2,  #(CODELONG & 0xFFFF)
+	movt r2, #(CODELONG >> 16)
 
 	ldr r1, [r3]
 	ldr r0, [r2]

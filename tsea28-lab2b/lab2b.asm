@@ -176,6 +176,12 @@ mainloop:
 ;*
 intgpiod:
                      ; Here is the interrupt routine triggered by port D
+	; rensa avbrott
+	mov  r0, #(GPIOD_GPIOICR & 0xFFFF)
+	movt r0, #(GPIOD_GPIOICR >> 16)
+	mov r1, #0x80 ; 0b10000000
+	str r1, [r0]
+	; print
 	push {lr}
 	bl SKAVH
 	pop {lr}
@@ -193,14 +199,15 @@ intgpiod:
 intgpioe:
 
                     ; Here is the interrupt routine triggered by port E
+	; rensa avbrott
+	mov  r0, #(GPIOE_GPIOICR & 0xFFFF)
+	movt r0, #(GPIOE_GPIOICR >> 16)
+	mov r1, #0x10 ; 0b10000
+	str r1, [r0]
+	; print
 	push {lr}
 	bl SKAVV
 	pop {lr}
-	; sätta port E[4] till 1
-	mov  r0, #(GPIOE_GPIODATA & 0xFFFF)
-	movt r0, #(GPIOE_GPIODATA >> 16)
-	mov r1, #0x10 ; 0b10000
-	str r1, [r0]
 	bx lr
 
 
