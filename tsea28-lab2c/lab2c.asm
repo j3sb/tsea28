@@ -149,11 +149,13 @@ RightInt	.equ	0x20001010 ; 1 if interupt was triggered
 
 
 main:
-ts	bl inituart
+	bl inituart
 	bl initGPIOB
 	bl initGPIOD
 	bl initGPIOE
 	bl initint
+
+	bl initValues
 
 
 
@@ -161,37 +163,40 @@ ts	bl inituart
 mainloop:
 	mov r1, #1000
 	bl DELAY
+	CPSID I
 	bl SKBAK
-
-	; check if right was trigered
-	mov r0, #(RightInt & 0xFFFF)
-	movt r0, #(RightInt >> 16)
-	ldr r1, [r0]
-	cmp r1, #1
-	beq right
-
-
-	; check if left was trigered
-	mov r0, #(LeftInt & 0xFFFF)
-	movt r0, #(LeftInt >> 16)
-	ldr r1, [r0]
-	cmp r1, #1
-	beq right
+	CPSIE I
 
 
     b    mainloop
 
-right:
-	bl SKAVH
-	mov r1, #0
-	str r1, [r0]
-	bx lr
-
-
-left:
-	bl SKAVV
-	mov r1, #0
-	str r1, [r0]
+initValues:
+	mov  r0, #(0x00010203 & 0xFFFF)
+	movt r0, #(0x00010203 >> 16)
+	mov  r1, #(0x10111213 & 0xFFFF)
+	movt r1, #(0x10111213 >> 16)
+	mov  r2, #(0x20212223 & 0xFFFF)
+	movt r2, #(0x20212223 >> 16)
+	mov  r3, #(0x30313233 & 0xFFFF)
+	movt r3, #(0x30313233 >> 16)
+	mov  r4, #(0x40414243 & 0xFFFF)
+	movt r4, #(0x40414243 >> 16)
+	mov  r5, #(0x50515253 & 0xFFFF)
+	movt r5, #(0x50515253 >> 16)
+	mov  r6, #(0x60616263 & 0xFFFF)
+	movt r6, #(0x60616263 >> 16)
+	mov  r7, #(0x70717273 & 0xFFFF)
+	movt r7, #(0x70717273 >> 16)
+	mov  r8, #(0x80818283 & 0xFFFF)
+	movt r8, #(0x80818283 >> 16)
+	mov  r9, #(0x90919293 & 0xFFFF)
+	movt r9, #(0x90919293 >> 16)
+	mov  r10, #(0xa0a1a2a3 & 0xFFFF)
+	movt r10, #(0xa0a1a2a3 >> 16)
+	mov  r11, #(0xb0b1b2b3 & 0xFFFF)
+	movt r11, #(0xb0b1b2b3 >> 16)
+	mov  r12, #(0xc0c1c2c3 & 0xFFFF)
+	movt r12, #(0xc0c1c2c3 >> 16)
 	bx lr
 
 
@@ -207,11 +212,10 @@ intgpiod:
 	movt r0, #(GPIOD_GPIOICR >> 16)
 	mov r1, #0x80 ; 0b10000000
 	str r1, [r0]
-	; set flag
-	mov r0, #(RightInt & 0xFFFF)
-	movt r0, #(RightInt >> 16)
-	mov r1, #1
-	str r1, [r0]
+	; print
+	push {lr}
+	bl SKAVH
+	pop {lr}
 	bx lr
 
 
@@ -231,11 +235,10 @@ intgpioe:
 	movt r0, #(GPIOE_GPIOICR >> 16)
 	mov r1, #0x10 ; 0b10000
 	str r1, [r0]
-	; set flag
-	mov r0, #(LeftInt & 0xFFFF)
-	movt r0, #(LeftInt >> 16)
-	mov r1, #1
-	str r1, [r0]
+	; print
+	push {lr}
+	bl SKAVV
+	pop {lr}
 	bx lr
 
 

@@ -3171,3 +3171,1228 @@ Finished building target: "tsea28-lab1b.out"
  
 
 **** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+Finished building: "../lab2c.asm"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+Finished building: "../lab2c.asm"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+Finished building: "../lab2c.asm"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2b ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2b.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2b" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2b.d_raw"  "../lab2b.asm"
+Finished building: "../lab2b.asm"
+ 
+Building target: "tsea28-lab2b.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2b.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2b_linkInfo.xml" --rom_model -o "tsea28-lab2b.out" "./lab2b.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2b.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+Finished building: "../lab2c.asm"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../tm4c123gh6pm_startup_ccs.c"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="tm4c123gh6pm_startup_ccs.d_raw"  "../tm4c123gh6pm_startup_ccs.c"
+Finished building: "../tm4c123gh6pm_startup_ccs.c"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+Finished building: "../lab2c.asm"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+Finished building: "../lab2c.asm"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Clean-only build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 clean -O 
+ 
+rm -rf  "tsea28-lab2c.hex"  "tsea28-lab2c.out" 
+rm -rf "lab2c.obj" "tm4c123gh6pm_startup_ccs.obj" 
+rm -rf "tm4c123gh6pm_startup_ccs.d" 
+rm -rf "lab2c.d" 
+Finished clean
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+2 Assembly Errors, No Assembly Warnings
+ 
+>> Compilation failure
+subdir_rules.mk:7: recipe for target 'lab2c.obj' failed
+"../lab2c.asm", ERROR!   at line 167: [E0001] Undefined symbol
+		bl visaDioder
+ 
+"../lab2c.asm", ERROR!   at EOF: [E0300] The following symbols are undefined:
+  visaDioder
+ 
+Errors in Source - Assembler Aborted
+gmake: *** [lab2c.obj] Error 1
+Building file: "../tm4c123gh6pm_startup_ccs.c"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="tm4c123gh6pm_startup_ccs.d_raw"  "../tm4c123gh6pm_startup_ccs.c"
+Finished building: "../tm4c123gh6pm_startup_ccs.c"
+ 
+gmake: Target 'all' not remade because of errors.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2c.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2c" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2c.d_raw"  "../lab2c.asm"
+Finished building: "../lab2c.asm"
+ 
+Building target: "tsea28-lab2c.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2c.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2c_linkInfo.xml" --rom_model -o "tsea28-lab2c.out" "./lab2c.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2c.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2c ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2c.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+7 Assembly Errors, 12 Assembly Warnings
+ 
+>> Compilation failure
+subdir_rules.mk:7: recipe for target 'lab2d.obj' failed
+"../lab2d.asm", WARNING! at line 171: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 171: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 171: [W1500] warning:  relocation template 267 not found; returning OFR_INVALID
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", ERROR!   at line 171: [E0001] Undefined symbol
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 172: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 172: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 172: [W1500] warning:  relocation template 265 not found; returning OFR_INVALID
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", ERROR!   at line 172: [E0001] Undefined symbol
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 205: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 205: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 205: [W1500] warning:  relocation template 267 not found; returning OFR_INVALID
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", ERROR!   at line 205: [E0001] Undefined symbol
+		mov  r0, #(servstatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 206: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 206: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 206: [W1500] warning:  relocation template 265 not found; returning OFR_INVALID
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", ERROR!   at line 206: [E0001] Undefined symbol
+		movt r0, #(servstatus >> 16)
+ 
+"../lab2d.asm", ERROR!   at line 216: [E0000] Unrecognized special character
+		beq flyttahöger
+ 
+"../lab2d.asm", ERROR!   at line 219: [E0000] Unrecognized special character
+	flyttahöger:
+ 
+"../lab2d.asm", ERROR!   at EOF: [E0300] The following symbols are undefined:
+  servstatus
+ 
+Errors in Source - Assembler Aborted
+gmake: *** [lab2d.obj] Error 1
+gmake: Target 'all' not remade because of errors.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+2 Assembly Errors, No Assembly Warnings
+ 
+>> Compilation failure
+subdir_rules.mk:7: recipe for target 'lab2d.obj' failed
+"../lab2d.asm", ERROR!   at line 216: [E0000] Unrecognized special character
+		beq flyttahöger
+ 
+"../lab2d.asm", ERROR!   at line 219: [E0000] Unrecognized special character
+	flyttahöger:
+ 
+ 
+Errors in Source - Assembler Aborted
+gmake: *** [lab2d.obj] Error 1
+gmake: Target 'all' not remade because of errors.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+6 Assembly Errors, 12 Assembly Warnings
+ 
+>> Compilation failure
+subdir_rules.mk:7: recipe for target 'lab2d.obj' failed
+"../lab2d.asm", WARNING! at line 293: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 293: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 293: [W1500] warning:  relocation template 267 not found; returning OFR_INVALID
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", ERROR!   at line 293: [E0001] Undefined symbol
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 294: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 294: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 294: [W1500] warning:  relocation template 265 not found; returning OFR_INVALID
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", ERROR!   at line 294: [E0001] Undefined symbol
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", ERROR!   at line 297: [E0001] Undefined symbol
+		beq resolveServeVanster
+ 
+"../lab2d.asm", WARNING! at line 306: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 306: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 306: [W1500] warning:  relocation template 267 not found; returning OFR_INVALID
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", ERROR!   at line 306: [E0001] Undefined symbol
+		mov  r0, #(servestatus & 0xFFFF)
+ 
+"../lab2d.asm", WARNING! at line 307: [W1500] warning:  relocation template 275 not found; returning OFR_INVALID
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 307: [W1500] warning:  relocation template 277 not found; returning OFR_INVALID
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", WARNING! at line 307: [W1500] warning:  relocation template 265 not found; returning OFR_INVALID
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", ERROR!   at line 307: [E0001] Undefined symbol
+		movt r0, #(servestatus >> 16)
+ 
+"../lab2d.asm", ERROR!   at EOF: [E0300] The following symbols are undefined:
+  resolveServeVanster
+  servestatus
+ 
+Errors in Source - Assembler Aborted
+gmake: *** [lab2d.obj] Error 1
+gmake: Target 'all' not remade because of errors.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+2 Assembly Errors, No Assembly Warnings
+ 
+>> Compilation failure
+subdir_rules.mk:7: recipe for target 'lab2d.obj' failed
+"../lab2d.asm", ERROR!   at line 297: [E0001] Undefined symbol
+		beq resolveServeVanster
+ 
+"../lab2d.asm", ERROR!   at EOF: [E0300] The following symbols are undefined:
+  resolveServeVanster
+ 
+Errors in Source - Assembler Aborted
+gmake: *** [lab2d.obj] Error 1
+gmake: Target 'all' not remade because of errors.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+3 Assembly Errors, No Assembly Warnings
+ 
+>> Compilation failure
+subdir_rules.mk:7: recipe for target 'lab2d.obj' failed
+"../lab2d.asm", ERROR!   at line 235: [E0001] Undefined symbol
+		bl punktH
+ 
+"../lab2d.asm", ERROR!   at line 238: [E0001] Undefined symbol
+		bl punktV
+ 
+"../lab2d.asm", ERROR!   at EOF: [E0300] The following symbols are undefined:
+  punktV
+  punktH
+ 
+Errors in Source - Assembler Aborted
+gmake: *** [lab2d.obj] Error 1
+gmake: Target 'all' not remade because of errors.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+gmake[1]: 'tsea28-lab2d.out' is up to date.
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project tsea28-lab2d ****
+
+/opt/ccstudio/9.3/ccs/utils/bin/gmake -k -j 8 all -O 
+ 
+Building file: "../lab2d.asm"
+Invoking: ARM Compiler
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/jonbo278/workspace_v9/tsea28-lab2d" --include_path="/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="lab2d.d_raw"  "../lab2d.asm"
+Finished building: "../lab2d.asm"
+ 
+Building target: "tsea28-lab2d.out"
+Invoking: ARM Linker
+"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"tsea28-lab2d.map" --heap_size=0 --stack_size=512 -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/lib" -i"/opt/ccstudio/9.3/ccs/tools/compiler/ti-cgt-arm_18.12.4.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="tsea28-lab2d_linkInfo.xml" --rom_model -o "tsea28-lab2d.out" "./lab2d.obj" "./tm4c123gh6pm_startup_ccs.obj" "../tm4c123gh6pm.cmd"  -llibc.a 
+<Linking>
+Finished building target: "tsea28-lab2d.out"
+ 
+
+**** Build Finished ****

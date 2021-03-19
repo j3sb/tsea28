@@ -1,7 +1,7 @@
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=linux
-configDescList=org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab2a,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab2b,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab2c,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab1a,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab1b
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab1a,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab1b,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab2a,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab2b,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab2c,org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab2d
 eclipse.preferences.version=1
 org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab1a/activeLaunchMode=debug
 org.eclipse.launchbar.core.descriptorType.default\:tsea28-lab1a/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local

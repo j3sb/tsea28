@@ -33,6 +33,9 @@ void ResetISR(void);
 static void NmiSR(void);
 static void FaultISR(void);
 static void IntDefaultHandler(void);
+//** KPa 210116 Add gpioD and gpioE handlers
+static void _c_IntGPIODHandler(void);
+static void _c_IntGPIOEHandler(void);
 
 //*****************************************************************************
 //
@@ -86,8 +89,8 @@ void (* const g_pfnVectors[])(void) =
     IntDefaultHandler,                      // GPIO Port A
     IntDefaultHandler,                      // GPIO Port B
     IntDefaultHandler,                      // GPIO Port C
-    IntDefaultHandler,                      // GPIO Port D
-    IntDefaultHandler,                      // GPIO Port E
+    _c_IntGPIODHandler,                     // GPIO Port D    //* KPa 210116 Changed to unique handler
+    _c_IntGPIOEHandler,                     // GPIO Port E    //* KPa 210116 Changed to unique handler
     IntDefaultHandler,                      // UART0 Rx and Tx
     IntDefaultHandler,                      // UART1 Rx and Tx
     IntDefaultHandler,                      // SSI0 Rx and Tx
@@ -297,4 +300,21 @@ IntDefaultHandler(void)
     while(1)
     {
     }
+}
+
+//*****************************************************************************
+// KPa 210116
+// Additional interrupt routine call functions used in lab2 and lab3 in TSEA28
+//
+//*****************************************************************************
+void _c_IntGPIODHandler(void)
+{
+    __asm("       .global   intgpiod\n"
+          "       b.w       intgpiod");
+}
+
+void _c_IntGPIOEHandler(void)
+{
+    __asm("       .global   intgpioe\n"
+          "       b.w       intgpioe");
 }
